@@ -84,7 +84,7 @@ pip install -r requirements.txt
 jupyter notebook diabetes_classification_tree.ipynb
 ```
 
-## Notes on this cleanup
+<!-- ## Notes on this cleanup
 
 - The feature-importance chart originally used the third-party
   `yellowbrick` visualization library. It has been re-implemented with a
@@ -94,4 +94,4 @@ jupyter notebook diabetes_classification_tree.ipynb
 - `d = B` in the data-cleaning step does not create a copy — `d` and `B`
   point to the same DataFrame, so the zero-value cleanup mutates `B` as
   well. This is the original notebook's behaviour and has been documented
-  inline rather than changed.
+  inline rather than changed. -->
